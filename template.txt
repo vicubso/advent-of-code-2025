@@ -1,0 +1,57 @@
+# %% [markdown]
+# # AoC {year}, day {day}
+
+# %%
+import aocd # Advent of Code Data
+
+# %%
+puzzle = aocd.models.Puzzle(year={year}, day={day}) # Get puzzle
+input_data = puzzle.input_data # Get input data
+
+# %%
+# Open puzzle in browser, only if file is being run as notebook
+from IPython import get_ipython
+if get_ipython() is not None:
+    puzzle.view()
+else:
+    print("Not opening puzzle, since file is not being run as notebook")
+
+
+# %% [markdown]
+# ## Part 1
+
+# %%
+def part_1(data):
+    # Solution to part 1 goes here
+    return
+
+
+# %%
+print("Solving part 1...")
+solution_1 = part_1(input_data)
+print("Part 1 solution:", solution_1)
+
+# %%
+# Submit answer
+print("Sumbitting answer to part 1...")
+aocd.submit(answer=solution_1, day=puzzle.day, year=puzzle.year, part='a')
+
+# %% [markdown]
+# ## Part 2
+
+
+# %%
+def part_2(data):
+    # Solution to part 2 goes here
+    return
+
+
+# %%
+print("Solving part 2...")
+solution_2 = part_2(input_data)
+print("Part 2 solution:", solution_2)
+
+# %%
+# Submit answer
+print("Sumbitting answer to part 2...")
+aocd.submit(answer=solution_2, day=puzzle.day, year=puzzle.year, part='b')
